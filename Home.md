@@ -14,3 +14,6 @@ A summary of critical information such as the vision for the system, primary use
 - I often call this a "Good Things to Know" document.
 >## Valuable Deliverable?
 Yes
+
+>## Reference
+- http://www.agilemodeling.com/essays/agileDocumentation.htm
