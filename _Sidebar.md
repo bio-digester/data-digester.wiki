@@ -4,5 +4,5 @@
 >* [Design decisions](https://github.com/bio-digester/data-digester/wiki/Design-decisions)
 >* [Operations documentation](https://github.com/bio-digester/data-digester/wiki/Operations-documentation)
 >* [Requirements Document](https://github.com/bio-digester/data-digester/wiki/Requirements-Document)
->* [License]()
+>* [License](https://github.com/bio-digester/data-digester/blob/develop/LICENSE)
 >* [Contacts]()
